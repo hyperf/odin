@@ -13,7 +13,7 @@ Before installing Odin, please ensure your system meets the following requiremen
   - curl
   - mbstring
 - Composer >= 2.0
-- Hyperf Framework (2.2.x, 3.0.x or 3.1.x)
+- Hyperf Framework (2.2.x, 3.0.x, 3.1.x or 3.2.x)
 
 ### Recommended Configuration
 - PHP 8.1 or higher
