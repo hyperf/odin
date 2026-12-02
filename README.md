@@ -21,7 +21,7 @@ This project aims to help developers create more intelligent and flexible applic
 - PHP >= 8.0
 - PHP Extensions: bcmath, curl, mbstring
 - Composer >= 2.0
-- Hyperf Framework (2.2.x, 3.0.x or 3.1.x)
+- Hyperf Framework (2.2.x, 3.0.x, 3.1.x or 3.2.x)
 
 ## Installation
 

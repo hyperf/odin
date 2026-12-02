@@ -21,7 +21,7 @@ Odin 是一个基于 PHP 的 LLM 应用开发框架，其命名灵感来自于�
 - PHP >= 8.0
 - PHP 扩展：bcmath、curl、mbstring
 - Composer >= 2.0
-- Hyperf 框架 (2.2.x, 3.0.x 或 3.1.x)
+- Hyperf 框架 (2.2.x, 3.0.x, 3.1.x 或 3.2.x)
 
 ## 安装
 

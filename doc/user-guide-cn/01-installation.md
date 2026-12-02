@@ -13,7 +13,7 @@
   - curl
   - mbstring
 - Composer >= 2.0
-- Hyperf 框架 (2.2.x, 3.0.x 或 3.1.x)
+- Hyperf 框架 (2.2.x, 3.0.x, 3.1.x 或 3.2.x)
 
 ### 推荐配置
 - PHP 8.1 或更高版本
